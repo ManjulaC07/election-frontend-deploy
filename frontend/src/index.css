@@ -1,0 +1,69 @@
+:root {
+font-family: "Manrope", Arial, sans-serif;
+color: #2B1B12;
+background: #F7F3EA;
+
+font-synthesis: none;
+text-rendering: optimizeLegibility;
+-webkit-font-smoothing: antialiased;
+-moz-osx-font-smoothing: grayscale;
+
+--maroon: #800020;
+--maroon-deep: #5C0017;
+--cream: #F7F3EA;
+--cream-warm: #FFF8E7;
+--gold: #C08A3E;
+--ink: #2B1B12;
+--slate: #6B5B4F;
+--green: #3F7A5D;
+--red: #B23A34;
+--white: #FFFFFF;
+--border: rgba(128, 0, 32, 0.14);
+}
+
+* {
+  box-sizing: border-box;
+  }
+
+html {
+scroll-behavior: smooth;
+}
+
+body {
+margin: 0;
+min-width: 320px;
+min-height: 100vh;
+background: var(--cream);
+}
+
+body,
+button,
+input,
+select,
+textarea {
+font-family: "Manrope", Arial, sans-serif;
+}
+
+button,
+input,
+select,
+textarea {
+font-size: inherit;
+}
+
+button {
+cursor: pointer;
+}
+
+a {
+color: inherit;
+text-decoration: none;
+}
+
+img {
+max-width: 100%;
+}
+
+#root {
+min-height: 100vh;
+}

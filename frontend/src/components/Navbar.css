@@ -1,0 +1,107 @@
+
+.eca-navbar {
+  width: 100%;
+  min-height: 82px;
+  padding: 18px 6%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  position: relative;
+  z-index: 20;
+  background: #800020;
+  color: #ffffff;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.16);
+}
+
+.eca-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 800;
+  letter-spacing: 1.3px;
+  text-decoration: none;
+}
+
+.eca-brand-mark {
+  width: 38px;
+  height: 38px;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  border: 1px solid #c08a3e;
+  color: #f7f3ea;
+  font-family: Georgia, serif;
+  font-size: 24px;
+}
+
+.eca-nav-links {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.eca-nav-links a {
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.eca-nav-links a:hover {
+  color: #c08a3e;
+}
+
+.eca-menu-button {
+  display: none;
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  border-radius: 5px;
+  background: transparent;
+  color: #ffffff;
+  padding: 8px 12px;
+  font-size: 21px;
+}
+
+@media (max-width: 760px) {
+  .eca-navbar {
+    min-height: 72px;
+    padding: 15px 5%;
+  }
+
+  .eca-brand {
+    max-width: calc(100% - 55px);
+    font-size: 11px;
+    letter-spacing: 0.7px;
+  }
+
+  .eca-brand-mark {
+    width: 34px;
+    height: 34px;
+    font-size: 21px;
+  }
+
+  .eca-menu-button {
+    display: block;
+  }
+
+  .eca-nav-links {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    padding: 20px 6%;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+    background: #800020;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+  }
+
+  .eca-nav-links.eca-nav-open {
+    display: flex;
+  }
+}
